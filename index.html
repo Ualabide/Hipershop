@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hipershop | Planchas de Vapor Vertical Propress para Tiendas de Ropa</title>
+  <meta name="description" content="Planchas de vapor verticales profesionales Propress para boutiques, sastrerías y comercios de moda. Rápidas, seguras y listas para lino, seda, trajes, vestidos de novia y textil hogar.">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fuentes corporativas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    // Config Tailwind
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50:'#f5f7ff',100:'#e8ecff',200:'#ccd7ff',300:'#a3b6ff',400:'#7c94ff',
+              500:'#5875ff',600:'#3e5cf0',700:'#2e46bd',800:'#243893',900:'#1d2d73',
+            },
+            accent: {
+              50:'#fff7ed',100:'#ffedd5',200:'#fed7aa',300:'#fdba74',400:'#fb923c',
+              500:'#f97316',600:'#ea580c',700:'#c2410c',800:'#9a3412',900:'#7c2d12',
+            }
+          },
+          boxShadow: { soft: '0 10px 30px -10px rgba(24,39,75,.12), 0 8px 16px -8px rgba(24,39,75,.08)' }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html{scroll-behavior:smooth}
+    .focus-ring{outline:none;box-shadow:0 0 0 3px rgba(88,117,255,.35)}
+  </style>
+
+  <!-- GTM opcional -->
+  <script>
+    const GTM_ID = "GTM-XXXXXXX"; // Sustituye si lo tienes
+    if (GTM_ID && GTM_ID !== "GTM-XXXXXXX") {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer',GTM_ID);
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-800 antialiased">
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="h-16 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-3">
+          <!-- Logo: el link aportado es un commit de GitHub (no imagen directa). Dejo fallback a wordmark -->
+          <img src="https://github.com/Ualabide/Plancha-Vertical/commit/42eeaa786b0e27d081279013cb200096db5afafe#commitcomment-166405645"
+               alt="Hipershop"
+               class="h-7 w-auto"
+               onerror="this.remove();document.getElementById('wordmark').classList.remove('hidden')">
+          <span id="wordmark" class="hidden font-display text-xl font-extrabold tracking-tight">
+            Hipershop<span class="text-brand-600">.</span>
+          </span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#beneficios" class="hover:text-brand-700">Beneficios</a>
+          <a href="#modelos" class="hover:text-brand-700">Modelos</a>
+          <a href="#precios" class="hover:text-brand-700">Precios</a>
+          <a href="#servicio" class="hover:text-brand-700">Servicio técnico</a>
+          <a href="#contacto" class="inline-flex items-center rounded-xl bg-brand-600 px-4 py-2 font-medium text-white hover:bg-brand-700 transition shadow-soft">Solicitar demo</a>
+        </nav>
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center rounded-xl border px-3 py-2 hover:bg-slate-50" aria-label="Abrir menú">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <div id="mobileNav" class="md:hidden hidden pb-4">
+        <div class="flex flex-col gap-2 text-sm">
+          <a href="#beneficios" class="py-2">Beneficios</a>
+          <a href="#modelos" class="py-2">Modelos</a>
+          <a href="#precios" class="py-2">Precios</a>
+          <a href="#servicio" class="py-2">Servicio técnico</a>
+          <a href="#contacto" class="py-2 inline-flex items-center justify-center rounded-xl bg-brand-600 px-4 py-2 font-medium text-white hover:bg-brand-700 transition">Solicitar demo</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-br from-brand-50 via-white to-accent-50"></div>
+    <div class="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-brand-200 blur-3xl opacity-60"></div>
+    <div class="absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-accent-200 blur-3xl opacity-60"></div>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="py-16 md:py-24 grid md:grid-cols-2 items-center gap-10">
+        <div>
+          <span class="inline-flex items-center rounded-full bg-brand-100 px-3 py-1 text-xs font-medium text-brand-800">Solución profesional para retail de moda</span>
+          <h1 class="mt-5 font-display text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900">
+            Planchado <span class="text-brand-600">vertical</span> que vende: <br class="hidden md:block" /> impecable en minutos.
+          </h1>
+          <p class="mt-5 text-slate-600 text-lg leading-relaxed">
+            De trajes a seda y vestidos de novia. Con Propress, tus prendas pasan del almacén al perchero sin arrugas, sin tabla y sin perder tiempo.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#contacto" class="inline-flex items-center justify-center rounded-xl bg-brand-600 px-6 py-3 text-white font-semibold hover:bg-brand-700 transition shadow-soft">
+              Solicitar demo gratuita
+            </a>
+            <a href="#modelos" class="inline-flex items-center justify-center rounded-xl border px-6 py-3 font-semibold hover:bg-slate-50">
+              Ver modelos Propress
+            </a>
+          </div>
+          <div class="mt-6 flex items-center gap-4 text-xs text-slate-500">
+            <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Entrega 48–72h</div>
+            <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Garantía 2 años</div>
+            <div class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Servicio técnico propio</div>
+          </div>
+        </div>
+
+        <!-- Hero image: Pro 580 -->
+        <div class="relative">
+          <div class="rounded-2xl border bg-white p-4 shadow-soft">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-xl">
+              <img
+                src="https://raw.githubusercontent.com/Ualabide/Plancha-Vertical/main/Catalogo%20plancha-vertical-pro-580-steamer.jpg"
+                alt="Propress 580 Steamer"
+                class="h-full w-full object-cover"
+                onerror="this.parentElement.classList.add('bg-gradient-to-tr','from-slate-100','to-brand-100'); this.remove();">
+            </div>
+            <ul class="mt-4 grid grid-cols-2 gap-3 text-sm">
+              <li class="flex items-start gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Listo en <strong>45s</strong></li>
+              <li class="flex items-start gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Depósito XL y vapor continuo</li>
+              <li class="flex items-start gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Seguro para <strong>seda</strong> y <strong>tul</strong></li>
+              <li class="flex items-start gap-2"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Ideal para multi-tienda</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios (rediseñados con color e iconos) -->
+  <section id="beneficios" class="py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="md:text-center">
+        <h2 class="font-display text-3xl md:text-4xl font-extrabold tracking-tight">Hecho para <span class="text-brand-700">vender más</span>, no solo para planchar</h2>
+        <p class="mt-4 text-slate-600 md:max-w-2xl md:mx-auto">
+          Presentación impecable en percha, rotación de stock más ágil y mejor experiencia en probador. Además, el vapor refresca el tejido entre pruebas.
+        </p>
+      </div>
+
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card -->
+        <div class="relative overflow-hidden rounded-2xl border p-6 shadow-soft bg-gradient-to-br from-brand-50 to-white">
+          <div class="flex items-start gap-4">
+            <div class="rounded-xl p-3 bg-brand-600/10">
+              <!-- icon lightning -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900">Velocidad en el backroom</h3>
+              <p class="mt-2 text-sm text-slate-700">Arrugas fuera antes de colgar. Saca colecciones sin retrasos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative overflow-hidden rounded-2xl border p-6 shadow-soft bg-gradient-to-br from-accent-50 to-white">
+          <div class="flex items-start gap-4">
+            <div class="rounded-xl p-3 bg-accent-500/10">
+              <!-- icon feather -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M22 2s-7 0-12 5-5 12-5 12 7 0 12-5S22 2 22 2Zm-9.5 8.5L8 15l1 1 4.5-4.5-1-1Z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900">Tejidos delicados</h3>
+              <p class="mt-2 text-sm text-slate-700">Seda, encaje, tul o raso: vapor uniforme que respeta acabados.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative overflow-hidden rounded-2xl border p-6 shadow-soft bg-gradient-to-br from-brand-50 to-white">
+          <div class="flex items-start gap-4">
+            <div class="rounded-xl p-3 bg-brand-600/10">
+              <!-- icon ban ironing board -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-700" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-width="1.5" d="M3 9h18M6 18l3-6m9 6-3-6M4 4l16 16"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900">Sin tabla de planchar</h3>
+              <p class="mt-2 text-sm text-slate-700">Formato vertical, ligero y maniobrable. Ideal para espacios reducidos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative overflow-hidden rounded-2xl border p-6 shadow-soft bg-gradient-to-br from-accent-50 to-white">
+          <div class="flex items-start gap-4">
+            <div class="rounded-xl p-3 bg-accent-500/10">
+              <!-- icon sparkles -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l1.5 4.5L18 8l-4.5 1.5L12 14l-1.5-4.5L6 8l4.5-1.5L12 2Zm7 9l.8 2.2L22 14l-2.2.8L19 17l-.8-2.2L16 14l2.2-.8L19 11ZM4 15l.8 2.2L7 18l-2.2.8L4 21l-.8-2.2L1 18l2.2-.8L4 15Z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900">Higiene y frescor</h3>
+              <p class="mt-2 text-sm text-slate-700">Reduce olores entre usos y mejora la experiencia del cliente.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative overflow-hidden rounded-2xl border p-6 shadow-soft bg-gradient-to-br from-brand-50 to-white">
+          <div class="flex items-start gap-4">
+            <div class="rounded-xl p-3 bg-brand-600/10">
+              <!-- icon trending up -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-700" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-width="1.5" d="M3 17l6-6 4 4 7-7M14 5h7v7"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900">Coste bajo, impacto alto</h3>
+              <p class="mt-2 text-sm text-slate-700">Menos tiempo de personal, más prendas listas por hora.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative overflow-hidden rounded-2xl border p-6 shadow-soft bg-gradient-to-br from-accent-50 to-white">
+          <div class="flex items-start gap-4">
+            <div class="rounded-xl p-3 bg-accent-500/10">
+              <!-- icon headset -->
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2a8 8 0 00-8 8v6a3 3 0 003 3h1v-6H5V10a7 7 0 1114 0v3h-3v6h1a3 3 0 003-3v-6a8 8 0 00-8-8z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-semibold text-slate-900">Soporte cercano</h3>
+              <p class="mt-2 text-sm text-slate-700">Ajustes de caudal/temperatura y buenas prácticas por tejido.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modelos -->
+  <section id="modelos" class="py-16 md:py-24 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="md:text-center">
+        <h2 class="font-display text-3xl md:text-4xl font-extrabold tracking-tight">Gama <span class="text-brand-700">Propress</span> para retail</h2>
+        <p class="mt-4 text-slate-600">Tres niveles para cubrir desde boutiques a cadenas multi-tienda.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <!-- Mini -->
+        <article class="rounded-2xl border bg-white p-6 shadow-soft">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden border">
+            <img src="https://raw.githubusercontent.com/Ualabide/Plancha-Vertical/main/vaporizador-propress-mini-steamer%20(1).jpg"
+                 alt="Propress Mini Steamer"
+                 class="h-full w-full object-cover">
+          </div>
+          <h3 class="mt-4 font-semibold text-lg">Propress Mini</h3>
+          <p class="mt-1 text-sm text-slate-600">Ligera y portátil. Perfecta para boutiques y shootings.</p>
+          <div class="mt-4 flex items-center gap-2 text-xs text-slate-500">
+            <span class="inline-flex items-center rounded-full bg-brand-50 px-2 py-1">Calentamiento rápido</span>
+            <span class="inline-flex items-center rounded-full bg-brand-50 px-2 py-1">Compacta</span>
+          </div>
+          <div class="mt-3 text-lg font-bold">177€ <span class="text-xs font-normal text-slate-500">IVA no incl.</span></div>
+          <div class="mt-4 flex gap-3">
+            <a href="https://hipershoptienda.es/233-propress-mini" target="_blank" class="text-brand-700 underline text-sm">Ver ficha</a>
+          </div>
+        </article>
+
+        <!-- 290 -->
+        <article class="rounded-2xl border bg-white p-6 shadow-soft">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden border">
+            <img src="https://raw.githubusercontent.com/Ualabide/Plancha-Vertical/main/pro-290-steamer%20(1).jpg"
+                 alt="Propress 290 Steamer"
+                 class="h-full w-full object-cover">
+          </div>
+          <h3 class="mt-4 font-semibold text-lg">Propress 290</h3>
+          <p class="mt-1 text-sm text-slate-600">Potencia equilibrada para tiendas con volumen medio.</p>
+          <div class="mt-4 flex items-center gap-2 text-xs text-slate-500">
+            <span class="inline-flex items-center rounded-full bg-brand-50 px-2 py-1">Uso continuo</span>
+            <span class="inline-flex items-center rounded-full bg-brand-50 px-2 py-1">Backroom</span>
+          </div>
+          <div class="mt-3 text-lg font-bold">645€ <span class="text-xs font-normal text-slate-500">IVA no incl.</span></div>
+          <div class="mt-4 flex gap-3">
+            <a href="https://hipershoptienda.es/141-propress-290" target="_blank" class="text-brand-700 underline text-sm">Ver ficha</a>
+          </div>
+        </article>
+
+        <!-- 580 -->
+        <article class="rounded-2xl border bg-white p-6 shadow-soft">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden border">
+            <img src="https://raw.githubusercontent.com/Ualabide/Plancha-Vertical/main/Catalogo%20plancha-vertical-pro-580-steamer.jpg"
+                 alt="Propress 580 Steamer"
+                 class="h-full w-full object-cover">
+          </div>
+          <h3 class="mt-4 font-semibold text-lg">Propress 580</h3>
+          <p class="mt-1 text-sm text-slate-600">Máxima potencia y autonomía para multi-tienda.</p>
+          <div class="mt-4 flex items-center gap-2 text-xs text-slate-500">
+            <span class="inline-flex items-center rounded-full bg-brand-50 px-2 py-1">Depósito XL</span>
+            <span class="inline-flex items-center rounded-full bg-brand-50 px-2 py-1">Alto rendimiento</span>
+          </div>
+          <div class="mt-3 text-lg font-bold">800€ <span class="text-xs font-normal text-slate-500">IVA no incl.</span></div>
+          <div class="mt-4 flex gap-3">
+            <a href="https://hipershoptienda.es/propress-580/353983-plancha-vertical-pro-580-steamer.html" target="_blank" class="text-brand-700 underline text-sm">Ver ficha</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Precios / Packs -->
+  <section id="precios" class="py-16 md:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="md:text-center">
+        <h2 class="font-display text-3xl md:text-4xl font-extrabold tracking-tight">Packs y precios</h2>
+        <p class="mt-4 text-slate-600">Elige el modelo que encaja con tu ritmo de tienda. Soporte y garantía incluidos.</p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <!-- Starter -->
+        <div class="relative rounded-3xl border p-6 bg-white shadow-soft">
+          <span class="absolute -top-3 left-6 inline-flex items-center rounded-full bg-accent-500 px-3 py-1 text-xs font-semibold text-white shadow">Starter</span>
+          <h3 class="mt-4 font-semibold text-lg">Propress Mini</h3>
+          <p class="mt-1 text-sm text-slate-600">Ideal para boutiques y uso ocasional.</p>
+          <p class="mt-4 text-3xl font-bold">177€</p>
+          <p class="text-xs text-slate-500">IVA no incl.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>✓ Portátil y ligera</li>
+            <li>✓ Lista en &lt; 1 min</li>
+            <li>✓ Accesorios básicos</li>
+          </ul>
+          <a href="#contacto" class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-brand-600 px-4 py-2 font-medium text-white hover:bg-brand-700">Solicitar oferta</a>
+        </div>
+
+        <!-- Pro -->
+        <div class="relative rounded-3xl border p-6 bg-white shadow-soft">
+          <span class="absolute -top-3 left-6 inline-flex items-center rounded-full bg-brand-600 px-3 py-1 text-xs font-semibold text-white shadow">Pro</span>
+          <h3 class="mt-4 font-semibold text-lg">Propress 290</h3>
+          <p class="mt-1 text-sm text-slate-600">La más equilibrada para volumen medio.</p>
+          <p class="mt-4 text-3xl font-bold">645€</p>
+          <p class="text-xs text-slate-500">IVA no incl.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>✓ Vapor continuo</li>
+            <li>✓ Depósito de buena capacidad</li>
+            <li>✓ Para backroom</li>
+          </ul>
+          <a href="#contacto" class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-brand-600 px-4 py-2 font-medium text-white hover:bg-brand-700">Pedir presupuesto</a>
+        </div>
+
+        <!-- Multi-tienda -->
+        <div class="relative rounded-3xl border p-6 bg-white shadow-soft ring-2 ring-brand-600">
+          <span class="absolute -top-3 left-6 inline-flex items-center rounded-full bg-emerald-600 px-3 py-1 text-xs font-semibold text-white shadow">Multi-tienda</span>
+          <h3 class="mt-4 font-semibold text-lg">Propress 580</h3>
+          <p class="mt-1 text-sm text-slate-600">Alto rendimiento para cadenas y showrooms.</p>
+          <p class="mt-4 text-3xl font-bold">800€</p>
+          <p class="text-xs text-slate-500">IVA no incl.</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li>✓ Depósito XL y uso intensivo</li>
+            <li>✓ Calentamiento ~45s</li>
+            <li>✓ Accesorios pro</li>
+          </ul>
+          <a href="#contacto" class="mt-6 inline-flex w-full items-center justify-center rounded-xl bg-brand-600 px-4 py-2 font-medium text-white hover:bg-brand-700">Quiero este modelo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicio Técnico -->
+  <section id="servicio" class="py-16 md:py-24 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div class="rounded-2xl overflow-hidden border shadow-sm">
+          <img
+            src="https://raw.githubusercontent.com/Ualabide/Plancha-Vertical/main/servicio-tecnico.jpg"
+            alt="Servicio técnico Hipershop"
+            class="w-full h-full object-cover">
+        </div>
+        <div>
+          <h2 class="font-display text-3xl md:text-4xl font-extrabold tracking-tight">Servicio técnico <span class="text-brand-700">Hipershop</span></h2>
+          <p class="mt-4 text-slate-600">
+            Además de vender, acompañamos. Mantenimiento preventivo, repuestos originales y puesta a punto para que tu Propress rinda al máximo. Diagnóstico ágil y soporte en español.
+          </p>
+          <ul class="mt-6 space-y-3 text-sm">
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Revisión y limpieza de cal</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Sustitución de piezas oficiales</li>
+            <li class="flex items-start gap-3"><span class="mt-1 h-2 w-2 rounded-full bg-brand-600"></span> Asesoría de uso por tejido</li>
+          </ul>
+          <div class="mt-8">
+            <a href="#contacto" class="inline-flex items-center rounded-xl bg-brand-600 px-6 py-3 text-white font-semibold hover:bg-brand-700">Solicitar mantenimiento</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería breve -->
+  <section id="galeria" class="py-12">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <figure class="rounded-2xl overflow-hidden border">
+          <img src="https://raw.githubusercontent.com/Ualabide/Plancha-Vertical/main/Catalogo%20plancha-vertical-pro-580-steamer.jpg" alt="Propress 580" class="h-56 w-full object-cover">
+        </figure>
+        <figure class="rounded-2xl overflow-hidden border">
+          <img src="https://raw.githubusercontent.com/Ualabide/Plancha-Vertical/main/pro-290-steamer%20(1).jpg" alt="Propress 290" class="h-56 w-full object-cover">
+        </figure>
+        <figure class="rounded-2xl overflow-hidden border">
+          <img src="https://raw.githubusercontent.com/Ualabide/Plancha-Vertical/main/vaporizador-propress-mini-steamer%20(1).jpg" alt="Propress Mini" class="h-56 w-full object-cover">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto / Form -->
+  <section id="contacto" class="py-16 md:py-24">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-5 gap-10">
+        <div class="lg:col-span-2">
+          <h2 class="font-display text-3xl md:text-4xl font-extrabold tracking-tight">¿Hacemos una demo?</h2>
+          <p class="mt-4 text-slate-600">Cuéntanos tu tipo de tienda y el volumen diario. Te recomendaremos el modelo y los ajustes de vapor ideales.</p>
+
+          <!-- Información tienda -->
+          <div class="mt-6 rounded-2xl border p-6 bg-gradient-to-br from-brand-50 to-white">
+            <p class="text-sm text-slate-700"><strong>Información de la tienda</strong></p>
+            <p class="mt-2 text-sm text-slate-700">HIPERSHOP - Grupo LS S.L.</p>
+            <p class="mt-2 text-sm text-slate-700"><strong>Llámenos:</strong> <a href="tel:+34915652645" class="text-brand-700 underline">(+34) 91 565 26 45</a></p>
+            <p class="mt-2 text-sm text-slate-700"><strong>Envíenos un correo:</strong> <a class="text-brand-700 underline" href="mailto:info@hipershoptienda.es">info@hipershoptienda.es</a></p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-3">
+          <form id="leadForm" class="rounded-2xl border p-6 bg-white shadow-sm">
+            <div class="grid md:grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm font-medium">Nombre y apellidos*</label>
+                <input name="name" required type="text" class="mt-1 w-full rounded-xl border px-3 py-2 focus-ring" placeholder="Ej. Laura Gómez" />
+              </div>
+              <div>
+                <label class="text-sm font-medium">Email corporativo*</label>
+                <input name="email" required type="email" class="mt-1 w-full rounded-xl border px-3 py-2 focus-ring" placeholder="nombre@tu-tienda.com" />
+              </div>
+              <div>
+                <label class="text-sm font-medium">Teléfono</label>
+                <input name="phone" type="tel" class="mt-1 w-full rounded-xl border px-3 py-2 focus-ring" placeholder="+34 6XX XXX XXX" />
+              </div>
+              <div>
+                <label class="text-sm font-medium">Tipo de negocio*</label>
+                <select name="business_type" required class="mt-1 w-full rounded-xl border px-3 py-2 focus-ring">
+                  <option value="">Selecciona…</option>
+                  <option>Boutique</option>
+                  <option>Tienda de cadena</option>
+                  <option>Sastrería / Atelier</option>
+                  <option>Showroom</option>
+                  <option>Tienda online</option>
+                  <option>Lavandería</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-sm font-medium">Prendas al día*</label>
+                <select name="volume" required class="mt-1 w-full rounded-xl border px-3 py-2 focus-ring">
+                  <option value="">Selecciona…</option>
+                  <option>&lt; 20</option>
+                  <option>20–50</option>
+                  <option>51–100</option>
+                  <option>&gt; 100</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-sm font-medium">Horario preferente</label>
+                <input name="best_time" type="text" class="mt-1 w-full rounded-xl border px-3 py-2 focus-ring" placeholder="Ej. mañanas 10–13h" />
+              </div>
+            </div>
+            <div class="mt-4">
+              <label class="text-sm font-medium">Mensaje</label>
+              <textarea name="message" rows="4" class="mt-1 w-full rounded-xl border px-3 py-2 focus-ring" placeholder="Cuéntanos qué tejidos trabajas o qué problema quieres resolver"></textarea>
+            </div>
+
+            <!-- Consentimiento y RGPD -->
+            <div class="mt-4 space-y-3">
+              <label class="flex items-start gap-3 text-sm">
+                <input id="consent" type="checkbox" class="mt-1">
+                <span>Acepto ser contactad@ y confirmo que he leído la información básica de privacidad.</span>
+              </label>
+              <p class="text-xs text-slate-500">Responsable: Hipershop. Finalidad: atender tu solicitud. Legitimación: consentimiento. Destinatarios: no se cederán datos a terceros, salvo obligación legal. Derechos: acceso, rectificación y supresión, entre otros.</p>
+            </div>
+
+            <!-- UTM & meta (auto) -->
+            <input type="hidden" name="utm_source" />
+            <input type="hidden" name="utm_medium" />
+            <input type="hidden" name="utm_campaign" />
+            <input type="hidden" name="page_url" />
+            <input type="hidden" name="timestamp" />
+
+            <div class="mt-6 flex items-center gap-3">
+              <button id="submitBtn" type="submit" class="inline-flex items-center rounded-xl bg-brand-600 px-6 py-3 text-white font-semibold hover:bg-brand-700 disabled:opacity-50">
+                Enviar solicitud
+              </button>
+              <span id="formStatus" class="text-sm text-slate-500"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-slate-600">&copy; <span id="year"></span> Hipershop. Todos los derechos reservados.</p>
+      <p class="text-sm text-slate-600">Contacto: <a href="mailto:info@hipershoptienda.es" class="text-brand-700 underline">info@hipershoptienda.es</a> · <a href="tel:+34915652645" class="text-brand-700 underline">(+34) 91 565 26 45</a></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Menú móvil
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn?.addEventListener('click', () => mobileNav.classList.toggle('hidden'));
+
+    // Captura UTM y metadatos
+    const params = new URLSearchParams(window.location.search);
+    const leadForm = document.getElementById('leadForm');
+    if (leadForm) {
+      leadForm.elements['utm_source'].value = params.get('utm_source') || '';
+      leadForm.elements['utm_medium'].value = params.get('utm_medium') || '';
+      leadForm.elements['utm_campaign'].value = params.get('utm_campaign') || '';
+      leadForm.elements['page_url'].value = window.location.href;
+      leadForm.elements['timestamp'].value = new Date().toISOString();
+    }
+
+    // ENDPOINT del formulario (pégalo aquí cuando lo tengas)
+    const ENDPOINT = ""; // Ej.: "https://hook.eu1.make.com/abc123..." o Apps Script web app
+
+    const submitBtn = document.getElementById('submitBtn');
+    const formStatus = document.getElementById('formStatus');
+
+    // Enviar evento a GTM si está cargado
+    function pushLeadEvent(data) {
+      if (window.dataLayer) {
+        window.dataLayer.push({
+          event: 'lead_submit',
+          lead_email: data.email || '',
+          lead_source: data.utm_source || '',
+          lead_campaign: data.utm_campaign || ''
+        });
+      }
+    }
+
+    leadForm?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      formStatus.textContent = "";
+
+      if (!document.getElementById('consent').checked) {
+        formStatus.textContent = "Por favor, acepta el consentimiento de privacidad.";
+        formStatus.className = "text-sm text-red-600";
+        return;
+      }
+      if (!ENDPOINT) {
+        formStatus.textContent = "Configura el ENDPOINT de envío en el código antes de enviar.";
+        formStatus.className = "text-sm text-red-600";
+        return;
+      }
+
+      const formData = Object.fromEntries(new FormData(leadForm).entries());
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Enviando…";
+      formStatus.textContent = "Procesando tu solicitud…";
+      formStatus.className = "text-sm text-slate-500";
+
+      try {
+        const res = await fetch(ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(formData)
+        });
+        if (!res.ok) throw new Error("Error en el envío");
+
+        // Éxito
+        pushLeadEvent(formData);
+        leadForm.reset();
+        submitBtn.textContent = "Enviar solicitud";
+        submitBtn.disabled = false;
+        formStatus.textContent = "¡Gracias! Te contactaremos muy pronto.";
+        formStatus.className = "text-sm text-emerald-600";
+      } catch (err) {
+        submitBtn.textContent = "Enviar solicitud";
+        submitBtn.disabled = false;
+        formStatus.textContent = "Ups, algo no fue bien. Intenta de nuevo en unos minutos.";
+        formStatus.className = "text-sm text-red-600";
+        console.error(err);
+      }
+    });
+  </script>
+</body>
+</html>
